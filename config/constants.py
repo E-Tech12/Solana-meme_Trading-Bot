@@ -1,2 +1,3 @@
 APP_NAME = "Solana Rugpull Bot"
 VERSION = "1.0.0"
+GAS_RESERVE_SOL = 0.005
